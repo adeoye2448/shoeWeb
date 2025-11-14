@@ -1,0 +1,12 @@
+
+
+export default function About(){
+    return(
+        <div className="About">
+            <h1 className="head">About section</h1>
+            <div className="space">
+            <p className="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur consequuntur deserunt ex voluptatum iure sed expedita repudiandae consequatur, minima possimus cumque omnis delectus facere optio maxime autem suscipit sint ipsum debitis officia nemo fugiat. Odio, amet aperiam. Ex laboriosam suscipit maxime sequi quam ipsa facere ipsam tempore blanditiis dolorem consequuntur fugit cum temporibus impedit quia eligendi magni, nemo eos rerum porro maiores cumque, molestias ratione alias. In obcaecati illo modi unde quia facere. Nisi commodi id libero assumenda ut dicta cumque voluptate corporis, architecto delectus, veniam natus necessitatibus aliquid minima quas corrupti eligendi sunt. Dicta officiis iure ullam incidunt vero aspernatur vitae, maiores commodi, corporis velit maxime id ipsum ab quam reiciendis, nihil aliquam repudiandae earum architecto! Quas autem nemo doloremque aperiam, recusandae quidem sint, cumque commodi sequi nihil modi, aspernatur magnam assumenda adipisci? Placeat distinctio officia magnam amet quas, corrupti, debitis optio velit nostrum, architecto eaque. Temporibus ullam natus et unde quis dolor, ab, ex atque suscipit maxime assumenda. Minima porro dignissimos omnis, sapiente ipsum quidem ipsa modi, nihil mollitia doloribus sunt fugit, quae adipisci. Animi corporis tempore tenetur similique hic, sint minus veniam, laudantium, unde optio quisquam reiciendis. Porro nesciunt, quibusdam labore non sint minima exercitationem perspiciatis et. Ea totam dolorum deleniti officia corrupti nam doloremque dolores minima, excepturi modi itaque laborum alias id, quo eos facere fuga natus accusamus dolorem. Adipisci architecto odio labore sint velit atque quae, perferendis ipsam libero non odit aperiam magnam at corporis consequatur in? Vitae dolor exercitationem vel aspernatur explicabo corrupti voluptatem suscipit, laboriosam officia asperiores quisquam, perspiciatis aperiam, tempore placeat quo debitis temporibus quis ipsa dolores repellat! Maiores, molestias architecto facilis eaque adipisci distinctio sapiente excepturi amet tempora iusto mollitia nulla aut rerum veritatis doloremque animi rem aperiam officiis atque eos laborum iure repudiandae. aperiam?</p>
+            </div>
+        </div>
+    );
+}
